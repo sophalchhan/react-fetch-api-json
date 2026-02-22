@@ -1,0 +1,24 @@
+{
+  "products": [
+    { "id": 1, "name": "iPhone 15", "price": 999, "category": "Phone", "image": "https://i.pinimg.com/1200x/2c/72/b1/2c72b1c676062281b5b013da3f6f58f0.jpg" },
+    { "id": 2, "name": "Samsung S24", "price": 899, "category": "Phone", "image": "https://i.pinimg.com/736x/2f/e7/ce/2fe7ce58bdc66e04198c682af932a6b2.jpg" },
+    { "id": 3, "name": "Oppo Reno 10", "price": 499, "category": "Phone", "image": "https://i.pinimg.com/1200x/ef/81/2f/ef812f0b1fce8ee4c4f8e4b35feba788.jpg" },
+    { "id": 4, "name": "Xiaomi 13", "price": 650, "category": "Phone", "image": "https://i.pinimg.com/736x/42/62/8a/42628ab1220c8238a84ed878e65b6177.jpg" },
+    { "id": 5, "name": "MacBook Air M3", "price": 1200, "category": "Laptop", "image": "https://i.pinimg.com/736x/38/65/94/386594135756b1c8572b20991e9dd963.jpg" },
+    { "id": 6, "name": "Dell XPS 13", "price": 1100, "category": "Laptop", "image": "https://i.pinimg.com/1200x/75/b0/7f/75b07fe969f16e508bebf5addc4d6a62.jpg" },
+    { "id": 7, "name": "HP Pavilion", "price": 750, "category": "Laptop", "image": "https://i.pinimg.com/1200x/30/98/34/30983423d23469c633e1c2e978e7c18f.jpg" },
+    { "id": 8, "name": "Asus ROG", "price": 1500, "category": "Laptop", "image": "https://i.pinimg.com/736x/cb/40/68/cb40685221f65875289d73b05c940169.jpg" },
+    { "id": 9, "name": "iPad Pro", "price": 850, "category": "Tablet", "image": "https://via.placeholder.com/200" },
+    { "id": 10, "name": "Samsung Tab S9", "price": 700, "category": "Tablet", "image": "https://via.placeholder.com/200" },
+    { "id": 11, "name": "Apple Watch", "price": 399, "category": "Watch", "image": "https://via.placeholder.com/200" },
+    { "id": 12, "name": "Galaxy Watch", "price": 350, "category": "Watch", "image": "https://via.placeholder.com/200" },
+    { "id": 13, "name": "Sony Headphone", "price": 199, "category": "Audio", "image": "https://via.placeholder.com/200" },
+    { "id": 14, "name": "AirPods Pro", "price": 249, "category": "Audio", "image": "https://via.placeholder.com/200" },
+    { "id": 15, "name": "JBL Speaker", "price": 120, "category": "Audio", "image": "https://via.placeholder.com/200" },
+    { "id": 16, "name": "Logitech Mouse", "price": 45, "category": "Accessory", "image": "https://via.placeholder.com/200" },
+    { "id": 17, "name": "Mechanical Keyboard", "price": 90, "category": "Accessory", "image": "https://via.placeholder.com/200" },
+    { "id": 18, "name": "USB-C Hub", "price": 35, "category": "Accessory", "image": "https://via.placeholder.com/200" },
+    { "id": 19, "name": "Gaming Chair", "price": 250, "category": "Furniture", "image": "https://via.placeholder.com/200" },
+    { "id": 20, "name": "Office Desk", "price": 300, "category": "Furniture", "image": "https://via.placeholder.com/200" }
+  ]
+}
